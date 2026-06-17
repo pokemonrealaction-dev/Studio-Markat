@@ -1,0 +1,660 @@
+/* ==========================================
+   STUDIO MARKAT
+   animations.css
+========================================== */
+
+/* ==========================================
+   GLOBAL TRANSITIONS
+========================================== */
+
+*{
+    transition:
+        background-color .3s ease,
+        color .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+/* ==========================================
+   LOADER
+========================================== */
+
+#loader{
+    animation:loaderFadeOut .8s ease forwards;
+    animation-delay:1.8s;
+}
+
+@keyframes loaderFadeOut{
+
+    to{
+        opacity:0;
+        visibility:hidden;
+    }
+
+}
+
+/* ==========================================
+   FLOAT
+========================================== */
+
+.float{
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================
+   FADE UP
+========================================== */
+
+.fade-up{
+
+opacity:0;
+
+transform:translateY(40px);
+
+animation:fadeUp .8s forwards;
+
+}
+
+@keyframes fadeUp{
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================
+   FADE DOWN
+========================================== */
+
+.fade-down{
+
+opacity:0;
+
+transform:translateY(-40px);
+
+animation:fadeDown .8s forwards;
+
+}
+
+@keyframes fadeDown{
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================
+   FADE LEFT
+========================================== */
+
+.fade-left{
+
+opacity:0;
+
+transform:translateX(-50px);
+
+animation:fadeLeft .8s forwards;
+
+}
+
+@keyframes fadeLeft{
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+/* ==========================================
+   FADE RIGHT
+========================================== */
+
+.fade-right{
+
+opacity:0;
+
+transform:translateX(50px);
+
+animation:fadeRight .8s forwards;
+
+}
+
+@keyframes fadeRight{
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+/* ==========================================
+   ZOOM IN
+========================================== */
+
+.zoom-in{
+
+opacity:0;
+
+transform:scale(.8);
+
+animation:zoomIn .8s forwards;
+
+}
+
+@keyframes zoomIn{
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+/* ==========================================
+   HERO IMAGE
+========================================== */
+
+.hero-right img{
+
+animation:heroFloat 5s ease-in-out infinite;
+
+}
+
+@keyframes heroFloat{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================
+   BUTTON GLOW
+========================================== */
+
+.btn-primary{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.btn-primary::after{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:70%;
+
+height:100%;
+
+background:linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.35),
+
+transparent
+
+);
+
+transform:skewX(-20deg);
+
+}
+
+.btn-primary:hover::after{
+
+animation:shine .9s;
+
+}
+
+@keyframes shine{
+
+100%{
+
+left:180%;
+
+}
+
+}
+
+/* ==========================================
+   CARD HOVER
+========================================== */
+
+.service-card:hover,
+
+.package:hover,
+
+.video-card:hover,
+
+.contact-card:hover{
+
+animation:hoverLift .35s forwards;
+
+}
+
+@keyframes hoverLift{
+
+to{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+/* ==========================================
+   ICON PULSE
+========================================== */
+
+.icon-circle{
+
+animation:pulse 2.5s infinite;
+
+}
+
+@keyframes pulse{
+
+0%{
+
+box-shadow:0 0 0 rgba(212,160,23,.5);
+
+}
+
+50%{
+
+box-shadow:0 0 25px rgba(212,160,23,.6);
+
+}
+
+100%{
+
+box-shadow:0 0 0 rgba(212,160,23,.5);
+
+}
+
+}
+
+/* ==========================================
+   GOLD GLOW
+========================================== */
+
+.gold-glow{
+
+animation:goldGlow 2s infinite alternate;
+
+}
+
+@keyframes goldGlow{
+
+from{
+
+text-shadow:0 0 5px rgba(212,160,23,.4);
+
+}
+
+to{
+
+text-shadow:
+
+0 0 12px rgba(212,160,23,.9),
+
+0 0 22px rgba(212,160,23,.6);
+
+}
+
+}
+
+/* ==========================================
+   IMAGE ZOOM
+========================================== */
+
+.video-card img{
+
+transition:.45s;
+
+}
+
+.video-card:hover img{
+
+transform:scale(1.08);
+
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+header{
+
+transition:.35s;
+
+}
+
+header.scrolled{
+
+background:rgba(5,8,15,.95);
+
+box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================
+   SCROLL INDICATOR
+========================================== */
+
+.scroll-indicator{
+
+position:absolute;
+
+bottom:35px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+animation:scrollBounce 2s infinite;
+
+}
+
+@keyframes scrollBounce{
+
+0%{
+
+transform:translate(-50%,0);
+
+}
+
+50%{
+
+transform:translate(-50%,10px);
+
+}
+
+100%{
+
+transform:translate(-50%,0);
+
+}
+
+}
+
+/* ==========================================
+   SPIN
+========================================== */
+
+.spin{
+
+animation:spin 8s linear infinite;
+
+}
+
+@keyframes spin{
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* ==========================================
+   SHAKE
+========================================== */
+
+.shake:hover{
+
+animation:shake .45s;
+
+}
+
+@keyframes shake{
+
+25%{
+
+transform:translateX(-4px);
+
+}
+
+50%{
+
+transform:translateX(4px);
+
+}
+
+75%{
+
+transform:translateX(-4px);
+
+}
+
+}
+
+/* ==========================================
+   SCALE
+========================================== */
+
+.scale-hover{
+
+transition:.35s;
+
+}
+
+.scale-hover:hover{
+
+transform:scale(1.05);
+
+}
+
+/* ==========================================
+   SCROLL TO TOP
+========================================== */
+
+#topBtn{
+
+transition:.35s;
+
+}
+
+#topBtn:hover{
+
+transform:translateY(-6px);
+
+}
+
+/* ==========================================
+   WHATSAPP
+========================================== */
+
+.whatsapp-float{
+
+animation:whatsappPulse 2s infinite;
+
+}
+
+@keyframes whatsappPulse{
+
+0%{
+
+box-shadow:0 0 0 rgba(37,211,102,.5);
+
+}
+
+50%{
+
+box-shadow:0 0 22px rgba(37,211,102,.8);
+
+}
+
+100%{
+
+box-shadow:0 0 0 rgba(37,211,102,.5);
+
+}
+
+}
+
+/* ==========================================
+   SECTION REVEAL
+========================================== */
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(60px);
+
+transition:1s;
+
+}
+
+.reveal.active{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/* ==========================================
+   STAGGER DELAYS
+========================================== */
+
+.delay-1{
+
+animation-delay:.2s;
+
+}
+
+.delay-2{
+
+animation-delay:.4s;
+
+}
+
+.delay-3{
+
+animation-delay:.6s;
+
+}
+
+.delay-4{
+
+animation-delay:.8s;
+
+}
+
+.delay-5{
+
+animation-delay:1s;
+
+}
+
+/* ==========================================
+   BACKGROUND GLOW
+========================================== */
+
+.bg-glow{
+
+position:absolute;
+
+width:500px;
+
+height:500px;
+
+border-radius:50%;
+
+background:rgba(212,160,23,.06);
+
+filter:blur(120px);
+
+animation:bgMove 12s ease-in-out infinite alternate;
+
+}
+
+@keyframes bgMove{
+
+from{
+
+transform:translate(-60px,-40px);
+
+}
+
+to{
+
+transform:translate(80px,60px);
+
+}
+
+}
+
+/* ==========================================
+   END
+========================================== */

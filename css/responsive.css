@@ -1,0 +1,534 @@
+/* ==========================================
+   STUDIO MARKAT
+   responsive.css
+========================================== */
+
+/* ==============================
+   1200px
+============================== */
+
+@media (max-width:1200px){
+
+nav{
+
+padding:18px 25px;
+
+}
+
+#home{
+
+padding:140px 25px 80px;
+
+gap:40px;
+
+}
+
+.hero-left h1{
+
+font-size:54px;
+
+}
+
+section{
+
+padding:90px 25px;
+
+}
+
+}
+
+/* ==============================
+   992px
+============================== */
+
+@media (max-width:992px){
+
+#home{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.hero-left{
+
+order:2;
+
+}
+
+.hero-right{
+
+order:1;
+
+}
+
+.hero-left p{
+
+margin:auto;
+
+margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+.availability{
+
+margin:auto;
+
+}
+
+.hero-right img{
+
+max-width:480px;
+
+}
+
+.service-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.pricing-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.portfolio-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.contact-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.grid-2{
+
+grid-template-columns:1fr;
+
+}
+
+.grid-3{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.grid-4{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+/* ==============================
+   768px
+============================== */
+
+@media (max-width:768px){
+
+nav{
+
+padding:18px;
+
+}
+
+nav ul{
+
+display:none;
+
+}
+
+.logo img{
+
+width:150px;
+
+}
+
+.hero-left h1{
+
+font-size:42px;
+
+}
+
+.hero-left p{
+
+font-size:16px;
+
+}
+
+section h2{
+
+font-size:34px;
+
+}
+
+.service-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.portfolio-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.features{
+
+grid-template-columns:1fr;
+
+}
+
+.grid-3{
+
+grid-template-columns:1fr;
+
+}
+
+.grid-4{
+
+grid-template-columns:1fr;
+
+}
+
+.package{
+
+padding:35px;
+
+}
+
+.package h1{
+
+font-size:48px;
+
+}
+
+.calculator-box{
+
+padding:30px;
+
+}
+
+form{
+
+gap:15px;
+
+}
+
+.contact-card{
+
+padding:30px;
+
+}
+
+footer{
+
+padding:50px 20px;
+
+}
+
+}
+
+/* ==============================
+   576px
+============================== */
+
+@media (max-width:576px){
+
+header{
+
+backdrop-filter:blur(8px);
+
+}
+
+nav{
+
+padding:15px;
+
+}
+
+.logo img{
+
+width:135px;
+
+}
+
+#home{
+
+padding:120px 20px 60px;
+
+}
+
+.hero-left h4{
+
+font-size:16px;
+
+letter-spacing:2px;
+
+}
+
+.hero-left h1{
+
+font-size:34px;
+
+}
+
+.hero-left p{
+
+font-size:15px;
+
+line-height:1.7;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.btn-primary,
+
+.btn-secondary{
+
+width:100%;
+
+max-width:280px;
+
+text-align:center;
+
+}
+
+.hero-right img{
+
+max-width:100%;
+
+}
+
+section{
+
+padding:70px 20px;
+
+}
+
+section h2{
+
+font-size:30px;
+
+margin-bottom:50px;
+
+}
+
+.service-card{
+
+padding:28px;
+
+}
+
+.video-card{
+
+height:200px;
+
+font-size:18px;
+
+}
+
+.package{
+
+padding:30px;
+
+}
+
+.package h3{
+
+font-size:24px;
+
+}
+
+.package h1{
+
+font-size:42px;
+
+}
+
+.calculator-box{
+
+padding:20px;
+
+}
+
+.calculator-box input,
+
+.calculator-box select{
+
+padding:14px;
+
+}
+
+form input,
+
+form textarea,
+
+form select{
+
+padding:15px;
+
+font-size:15px;
+
+}
+
+form button{
+
+padding:16px;
+
+}
+
+#about p{
+
+font-size:16px;
+
+line-height:1.8;
+
+}
+
+footer h2{
+
+font-size:28px;
+
+}
+
+footer p{
+
+font-size:14px;
+
+}
+
+.whatsapp-float{
+
+width:58px;
+
+height:58px;
+
+font-size:26px;
+
+right:20px;
+
+bottom:20px;
+
+}
+
+#topBtn{
+
+width:50px;
+
+height:50px;
+
+right:20px;
+
+bottom:95px;
+
+}
+
+}
+
+/* ==============================
+   420px
+============================== */
+
+@media (max-width:420px){
+
+.hero-left h1{
+
+font-size:30px;
+
+}
+
+.hero-left p{
+
+font-size:14px;
+
+}
+
+section h2{
+
+font-size:26px;
+
+}
+
+.package h1{
+
+font-size:36px;
+
+}
+
+.service-card h3{
+
+font-size:22px;
+
+}
+
+.video-card{
+
+height:180px;
+
+}
+
+}
+
+/* ==============================
+   LARGE SCREENS
+============================== */
+
+@media (min-width:1600px){
+
+#home,
+
+.container,
+
+.service-grid,
+
+.pricing-grid,
+
+.portfolio-grid{
+
+max-width:1500px;
+
+}
+
+.hero-left h1{
+
+font-size:72px;
+
+}
+
+.hero-left p{
+
+font-size:20px;
+
+}
+
+section h2{
+
+font-size:54px;
+
+}
+
+}
